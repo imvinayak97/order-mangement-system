@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.PathVariable;
         url = "${services.product.base-url}"
 )
 public interface ProductFeignClient {
-
+//comment
     @GetMapping("/api/products/{id}")
     ProductResponse getProductById(@PathVariable("id") long productId);
 }
